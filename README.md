@@ -68,3 +68,27 @@ Output files: `win_results.csv`, `speed_results.csv`, `win_rates.png`, `speed.pn
 - The heuristic agent beat the random agent 96% of the time, so both agents are clearly better than random play.
 - Alpha-beta pruning makes a big difference as the depth grows. At depth 6 it looked at about 12 times fewer nodes and was about 14 times faster. Pruning does not change which move minimax picks, only how fast it finds it.
 - At depth 2 pruning barely helps, because there are very few branches to cut. The small difference there comes from the two tests playing different games.
+
+## AI techniques in the code
+
+| Technique | Where it is in the code |
+|---|---|
+| Depth-limited minimax search | `minimax()` in `agents.py` |
+| Alpha-beta pruning | the `alpha` / `beta` checks inside `minimax()`, turned on or off with `use_pruning` |
+| Evaluation function (center control, 2- and 3-in-a-row threats) | `score_board()` and `score_window()` in `agents.py` |
+| Move ordering (center columns first, so pruning cuts more) | `order_moves()` in `agents.py` |
+| Rule-based heuristic agent | `heuristic_agent()` in `agents.py` |
+| Random tie-breaking between equally good moves | `minimax_agent()` and `heuristic_agent()` in `agents.py` |
+
+## Limitations
+
+- The heuristic agent turned out to be a weak opponent, so minimax won close to 100% of games at every depth. This made it hard to see a difference between depths 2, 4 and 6.
+- The no-pruning speed test only used 10 games per depth because it is slow.
+- Everything is written in plain Python, so searching deeper than depth 6 would get slow.
+- The games are random, so the results change slightly each run.
+
+## Credits
+
+- [NumPy](https://numpy.org/) for the game board and averaging results
+- [Matplotlib](https://matplotlib.org/) for the charts
+- The board evaluation weights follow the approach from Keith Galli's Connect Four AI tutorial: https://github.com/KeithGalli/Connect4-Python
