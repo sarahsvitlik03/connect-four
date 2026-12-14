@@ -1,0 +1,7 @@
+Depth,Pruning,Avg nodes per move,Avg seconds per move
+2,Yes,43,0.0015
+2,No,41,0.0014
+4,Yes,570,0.0177
+4,No,1672,0.0564
+6,Yes,6027,0.1821
+6,No,71328,2.5056
