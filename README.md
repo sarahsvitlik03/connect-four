@@ -31,7 +31,7 @@ pip install numpy matplotlib
 python run_experiments.py
 ```
 
-It takes about 10 minutes. The games are random, so the numbers will be a little different each run.
+The games are random, so the numbers will be a little different each run.
 
 Output files: `win_results.csv`, `speed_results.csv`, `win_rates.png`, `speed.png`
 
@@ -49,8 +49,6 @@ Output files: `win_results.csv`, `speed_results.csv`, `win_rates.png`, `speed.pn
 | Minimax (depth 6) | Random | 100 | 0 | 0 |
 | Heuristic | Random | 96 | 0 | 4 |
 
-![Win rates](win_rates.png)
-
 ### Speed per move
 
 | Depth | Pruning | Avg nodes | Avg seconds |
@@ -61,8 +59,6 @@ Output files: `win_results.csv`, `speed_results.csv`, `win_rates.png`, `speed.pn
 | 4 | No | 1,672 | 0.056 |
 | 6 | Yes | 6,027 | 0.18 |
 | 6 | No | 71,328 | 2.51 |
-
-![Speed](speed.png)
 
 ### What the results show
 
