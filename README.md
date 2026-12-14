@@ -4,6 +4,8 @@
 
 This project compares a search-based agent (minimax with alpha-beta pruning) to a simple rule-based (heuristic) agent at playing Connect Four. A random agent is included as a floor baseline.
 
+Video demo: https://youtu.be/g4iofyFJY74
+
 ## Files
 
 | File | What it does |
